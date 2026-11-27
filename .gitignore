@@ -1,0 +1,7 @@
+datos/*
+!datos/.gitkeep
+reportes/*
+!reportes/.gitkeep
+vista/
+pruebas/
+organizado/
